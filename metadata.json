@@ -1,0 +1,6 @@
+{
+  "name": "MessWise AI",
+  "description": "AI Mess Food-Waste Predictor for hostel mess attendance forecasting, food preparation planning, and waste analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
